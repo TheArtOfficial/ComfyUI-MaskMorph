@@ -1,0 +1,2 @@
+# Uses only ComfyUI core deps. Torch provided by ComfyUI runtime.
+# Add optional extras below if needed.

@@ -1,0 +1,25 @@
+# Bytecode / caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+
+# Virtual envs / tooling
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+
+# Logs / temp
+*.log
+*.tmp
+*.bak
+*.swp
+
+# OS noise
+.DS_Store
+Thumbs.db
+ehthumbs.db
